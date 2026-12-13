@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local storage (cloned repos, manifests, SQLite evidence index)
+storage/
+backend/storage/
+*.db
+
+# Local tooling / secrets (never commit)
+settings.local.json
+.claude/
+.env
+.env.*
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+node_modules/
+frontend/dist/
